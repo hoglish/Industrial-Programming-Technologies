@@ -8,7 +8,6 @@
 - ОС: Ubuntu Linux
 - Node.js / npm: v22.22.1 / v10.x
 - PostgreSQL / psql: 18.7 (Docker)
-- Коммит: _(вставь хэш коммита после git push)_
 
 ## Цель и результат
 
